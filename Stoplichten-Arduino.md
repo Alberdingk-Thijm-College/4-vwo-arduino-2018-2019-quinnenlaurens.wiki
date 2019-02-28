@@ -1,4 +1,3 @@
-![](https://raw.githubusercontent.com/Alberdingk-Thijm-College/4-vwo-arduino-2018-2019-quinnenlaurens/master/Foto's%20Wiki/IMG_1753.jpeg)
 ## INLEIDING
 
 Welkom bij onze wiki van ons Arduino project!
