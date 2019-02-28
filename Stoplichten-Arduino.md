@@ -11,12 +11,12 @@ In ons kruispunt hebben we vijf stoplichten. vier werken voor de auto's, waarond
 
 ### DE STOPLICHTEN
 
-De stoplichten in het kruispunt gaan een voor een aan. Per stoplicht staat die 15 seconden op groen. Na 10 seconden begint het stoplicht te knipperen, dan weet je dat het bijna rood wordt. We hebben namelijk geen oranje licht in ons kruispunt, alleen rood en groen. Nadat het stoplicht op rood is gegaan, moet je ongeveer 45 seconden wachten voordat hij weer op groen springt. Tenzij er een bus of een voetganger aankomt, die hebben altijd voorrang.
+De stoplichten in het kruispunt gaan een voor een aan. Elk stoplicht staat 15 seconden op groen. Nadat het stoplicht 10 seconden op groen heeft gestaan begint het groene licht te knipperen, dan weet je dat het over 5 seconden rood wordt. We hebben geen oranje licht in ons kruispunt, alleen rood en groen. Nadat het stoplicht op rood is gegaan, moet je ongeveer 45 seconden wachten voordat hij weer op groen springt. Dit is zo omdat de andere drie stoplichten 15 seconden op groen gaan, dus moet elk stoplicht 45 seconden wachten totdat die weer op groen springt. Tenzij er een bus of een voetganger aankomt, die hebben altijd voorrang. Dus als stoplicht 1 15 seconden op groen staat, staan de stoplichten 2, 3 en 4 15 seconden op rood. Als vervolgens stoplicht 2 na 15 seconden op rood gestaan te hebben op groen gaat, staan de stoplichten 1, 3 en 4 weer 15 seconden op rood. Enzovoort.
 
 ### BUSLIJN
 
-Het buslijn stoplicht kan geactiveerd worden door een knop die ingedrukt wordt. Hierdoor weet het systeem dat er een bus staat te wachten, zo krijgt de bus voorrang. Dus dat betekent dat zijn stoplicht als eerstvolgende op groen gaat. Voor de rest werkt het stoplicht voor de buslijn precies hetzelfde als alle andere stoplichten. Deze staat dus ook weer 15 seconde op groen.
-Nadat het buslijn stoplicht op rood gesprongen is, gaat het systeem weer verder waar hij gebleven was. 
+Het buslijn stoplicht kan geactiveerd worden door een knop die ingedrukt wordt. Hierdoor weet het systeem dat er een bus staat te wachten, zo krijgt de bus voorrang. In ons geval is stoplicht 2 voor de buslijn. Als bijvoorbeeld stoplicht 1, 2 en 4 op rood staan en stoplicht 3 op groen en er op het knopje van de buslijn gedrukt wordt, gaat stoplicht 2 als eerstvolgende stoplicht op groen. Als stoplicht 2 op groen heeft gestaan voor 15 seconden gaat die weer op rood en gaat stoplicht 4 op groen in plaats van 3, dit is omdat anders de stoplichten 1 en 4 langer moeten wachter voordat deze op groen gaan en dat zou niet eerlijk zijn.
+Voor de rest werkt het stoplicht voor de buslijn precies hetzelfde als alle andere stoplichten. Deze staat dus ook weer 15 seconde op groen.
 
 ### VOETGANGERS
 
