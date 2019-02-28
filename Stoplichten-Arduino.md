@@ -29,13 +29,13 @@ Het voetgangersstoplicht werkt precies hetzelfde als het buslijn stoplicht. Deze
 
 ## DE CODE
 
-Laurens heeft het grootste deel van de codes gewerkt. Er is ervoor verzorgt dat het stoplichtsysteem zonder problemen werkt. 
+Wij hebben ook natuurlijk veel tijd in de codes gestoken. Er is ervoor verzorgt dat het stoplichtsysteem zonder problemen werkt. 
 
-Er is een loop gemaakt waarin de stoplichten een voor een op groen gaat. Maar elke keer als er van stoplicht wordt verander, kijkt het programma of de knop van de buslijn is ingedrukt of dat de voetgangers knop is ingedrukt. Als er een knop ingedrukt is geweest, selecteert het programma het goede stoplicht.
+Er is een loop gemaakt waarin de stoplichten een voor een op groen gaat. Maar elke keer als er van stoplicht wordt veranderd, kijkt het programma of de knop van de buslijn is ingedrukt of dat de voetgangers knop is ingedrukt. Als er een knop ingedrukt is geweest, selecteert het programma het goede stoplicht.
 
 ![](https://raw.githubusercontent.com/Alberdingk-Thijm-College/4-vwo-arduino-2018-2019-quinnenlaurens/master/Foto's%20Wiki/Schermafbeelding%202019-02-28%20om%2017.18.40.png)
 
-Ook heb ik ook mijn eigen delay functie gemaakt. In die functie kijkt het programma iedere milliseconde of een van de knoppen is ingedrukt. Als er een knop ingedrukt is, wordt dat opgeslagen in een variabele.
+Ook heb ik ook mijn eigen delay functie gemaakt. In die functie kijkt het stukje code iedere milliseconde of een van de knoppen is ingedrukt. Als er een knop ingedrukt is, wordt dat opgeslagen in een variabele. Door die variabele kan de computer zien of er een speciale stoplicht aangezet moet worden.
 
 ![](https://raw.githubusercontent.com/Alberdingk-Thijm-College/4-vwo-arduino-2018-2019-quinnenlaurens/master/Foto's%20Wiki/Schermafbeelding%202019-02-28%20om%2017.20.36.png)
 
