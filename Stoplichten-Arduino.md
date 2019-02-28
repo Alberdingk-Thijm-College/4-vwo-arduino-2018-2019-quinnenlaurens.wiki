@@ -25,3 +25,6 @@ Het voetgangersstoplicht werkt precies hetzelfde als het buslijn stoplicht. Deze
 ## DE PINOUT
 
 ![](https://raw.githubusercontent.com/Alberdingk-Thijm-College/4-vwo-arduino-2018-2019-quinnenlaurens/master/Foto's%20Wiki/IMG_1753.jpeg)
+
+## DE CODE
+
