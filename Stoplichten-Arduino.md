@@ -11,11 +11,14 @@ In ons kruispunt hebben we vijf stoplichten. vier werken voor de auto's, waarond
 
 ### DE STOPLICHTEN
 
-De stoplichten in het kruispunt gaan een voor een aan. Per stoplicht staat die 15 seconden op groen. Na 10 seconden begint het stoplicht te knipperen, dan weet je dat het bijna rood wordt. We hebben namelijk geen oranje licht in ons kruispunt.
+De stoplichten in het kruispunt gaan een voor een aan. Per stoplicht staat die 15 seconden op groen. Na 10 seconden begint het stoplicht te knipperen, dan weet je dat het bijna rood wordt. We hebben namelijk geen oranje licht in ons kruispunt, alleen rood en groen. Nadat het stoplicht op rood is gegaan, moet je ongeveer 45 seconden wachten voordat hij weer op groen springt. Tenzij er een bus of een voetganger aankomt, die hebben altijd voorrang.
 
 ### BUSLIJN
 
-De buslijn kan geactiveerd worden door een knop die ingedrukt wordt. Hierdoor weet het systeem dat er een bus staat te wachten, zo krijgt de bus voorrang. Dus dat betekent dat zijn stoplicht als eerstvolgende op groen gaat. 
+Het buslijn stoplicht kan geactiveerd worden door een knop die ingedrukt wordt. Hierdoor weet het systeem dat er een bus staat te wachten, zo krijgt de bus voorrang. Dus dat betekent dat zijn stoplicht als eerstvolgende op groen gaat. Voor de rest werkt het stoplicht voor de buslijn precies hetzelfde als alle andere stoplichten. Deze staat dus ook weer 15 seconde op groen.
+Nadat het buslijn stoplicht op rood gesprongen is, gaat het systeem weer verder waar hij gebleven was. 
+
+### VOETGANGERS
 
 
 
