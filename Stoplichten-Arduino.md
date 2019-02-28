@@ -1,3 +1,5 @@
+![](         4-vwo-arduino-2018-2019-quinnenlaurens/Foto's Wiki/IMG_1753.jpeg       )
+
 ## INLEIDING
 
 Welkom bij onze wiki van ons Arduino project!
