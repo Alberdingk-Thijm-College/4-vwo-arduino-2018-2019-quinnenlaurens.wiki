@@ -20,5 +20,7 @@ Nadat het buslijn stoplicht op rood gesprongen is, gaat het systeem weer verder 
 
 ### VOETGANGERS
 
+Het voetgangersstoplicht werkt precies hetzelfde als het buslijn stoplicht. Deze heeft ook weer voorrang. De voetgangers hebben alleen wel een eigen stoplicht. Ook dit stoplicht gaat 15 seconden op groen, en gaat daarna weer op rood.
 
+## DE PINOUT
 
