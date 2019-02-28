@@ -1,1 +1,3 @@
-Welcome to the 4-vwo-arduino-2018-2019-quinnenlaurens wiki!
+Welkom bij onze wiki van ons Arduino project!
+
+Wij hebben in opdracht van school een stoplicht systeem met Arduino gebouwd. 
