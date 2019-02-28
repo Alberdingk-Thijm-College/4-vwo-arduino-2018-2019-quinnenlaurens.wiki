@@ -28,3 +28,18 @@ Het voetgangersstoplicht werkt precies hetzelfde als het buslijn stoplicht. Deze
 
 ## DE CODE
 
+Laurens heeft het grootste deel van de codes gewerkt. Er is ervoor verzorgt dat het stoplichtsysteem zonder problemen werkt. 
+
+Er is een loop gemaakt waarin de stoplichten een voor een op groen gaat. Maar elke keer als er van stoplicht wordt verander, kijkt het programma of de knop van de buslijn is ingedrukt of dat de voetgangers knop is ingedrukt. Als er een knop ingedrukt is geweest, selecteert het programma het goede stoplicht.
+
+![](https://raw.githubusercontent.com/Alberdingk-Thijm-College/4-vwo-arduino-2018-2019-quinnenlaurens/master/Foto's%20Wiki/Schermafbeelding%202019-02-28%20om%2017.18.40.png)
+
+Ook heb ik ook mijn eigen delay functie gemaakt. In die functie kijkt het programma iedere milliseconde of een van de knoppen is ingedrukt. Als er een knop ingedrukt is, wordt dat opgeslagen in een variabele.
+
+![](https://raw.githubusercontent.com/Alberdingk-Thijm-College/4-vwo-arduino-2018-2019-quinnenlaurens/master/Foto's%20Wiki/Schermafbeelding%202019-02-28%20om%2017.20.36.png)
+
+Elk stoplicht heeft ook weer een eigen “loop”. Ze zijn ook vrijwel identiek bij elk stoplicht. Het is ook erg simpel. Als het stoplicht opgevraagd wordt vanuit de normale loop, gaat hij op groen. Maar na 10 seconden gaat hij 5 seconden knipperen en springt hij op rood. Dan gaat het programma weer terug naar de normale loop.
+
+![](https://github.com/Alberdingk-Thijm-College/4-vwo-arduino-2018-2019-quinnenlaurens/blob/master/Foto's%20Wiki/Schermafbeelding%202019-02-28%20om%2017.29.35.png)
+
+Uiteraard staan alle codes in de GitHub!
