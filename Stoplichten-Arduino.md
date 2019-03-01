@@ -16,11 +16,11 @@ De stoplichten in het kruispunt gaan een voor een aan. Elk stoplicht staat 15 se
 ### BUSLIJN
 
 Het buslijn stoplicht kan geactiveerd worden door een knop die ingedrukt wordt. Hierdoor weet het systeem dat er een bus staat te wachten, zo krijgt de bus voorrang. In ons geval is stoplicht 2 voor de buslijn. Als bijvoorbeeld stoplicht 1, 2 en 4 op rood staan en stoplicht 3 op groen en er op het knopje van de buslijn gedrukt wordt, gaat stoplicht 2 als eerstvolgende stoplicht op groen. Als stoplicht 2 op groen heeft gestaan voor 15 seconden gaat die weer op rood en gaat stoplicht 4 op groen in plaats van 3, dit is omdat anders de stoplichten 1 en 4 langer moeten wachter voordat deze op groen gaan en dat zou niet eerlijk zijn.
-Voor de rest werkt het stoplicht voor de buslijn precies hetzelfde als alle andere stoplichten. Deze staat dus ook weer 15 seconde op groen.
+Voor de rest werkt het stoplicht voor de buslijn precies hetzelfde als alle andere stoplichten. Deze staat dus ook weer 15 seconde op groen. De buitenste knop is voor de buslijn.
 
 ### VOETGANGERS
 
-Het voetgangersstoplicht werkt precies hetzelfde als het buslijn stoplicht. Deze heeft ook weer voorrang. De voetgangers hebben alleen wel een eigen stoplicht. Ook dit stoplicht gaat 15 seconden op groen, en gaat daarna weer op rood.
+Het voetgangersstoplicht werkt precies hetzelfde als het buslijn stoplicht. Deze heeft ook weer voorrang. De voetgangers hebben alleen wel een eigen stoplicht. Ook dit stoplicht gaat 15 seconden op groen, en gaat daarna weer op rood. De binnenste knop is voor de voetgangers.
 
 ## DE PINOUT
 
