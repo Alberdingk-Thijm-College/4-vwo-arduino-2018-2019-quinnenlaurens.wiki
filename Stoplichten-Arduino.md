@@ -3,7 +3,7 @@
 Welkom bij onze wiki van ons Arduino project!
 
 Met het vak informatica op het ATC hebben Quinn en Laurens in opdracht van school een stoplicht systeem met Arduino gebouwd. Het systeem heeft een voetgangersstoplicht en een buslijn systeem ingebouwd. Ook zit er een systeem bij met knipperend groen licht, hierdoor weten mensen dat het stoplicht bijna op rood gaan. Als een soort oranje licht maar dan op onze eigen manier.
-De opdracht was dat we een kruising van stoplichten moesten voorzien. Dit hebben wij gedaan en we hebben er ook twee verdiepingsopdrachten bij gedaan, namelijk de buslijn en het voetgangersstoplicht.
+De opdracht was dat we een kruising van stoplichten moesten voorzien. Dit hebben wij gedaan en we hebben er ook drie verdiepingsopdrachten bij gedaan, namelijk de buslijn en het voetgangersstoplicht.
 
 ## INHOUD
 
@@ -11,7 +11,7 @@ In ons kruispunt hebben we vijf stoplichten. vier werken voor de auto's, waarond
 
 ### DE STOPLICHTEN
 
-De stoplichten in het kruispunt gaan een voor een aan. Elk stoplicht staat 15 seconden op groen. Nadat het stoplicht 10 seconden op groen heeft gestaan begint het groene licht te knipperen, dan weet je dat het over 5 seconden rood wordt. We hebben geen oranje licht in ons kruispunt, alleen rood en groen. Nadat het stoplicht op rood is gegaan, moet je ongeveer 45 seconden wachten voordat hij weer op groen springt. Dit is zo omdat de andere drie stoplichten 15 seconden op groen gaan, dus moet elk stoplicht 45 seconden wachten totdat die weer op groen springt. Tenzij er een bus of een voetganger aankomt, die hebben altijd voorrang. Dus als stoplicht 1 15 seconden op groen staat, staan de stoplichten 2, 3 en 4 15 seconden op rood. Als vervolgens stoplicht 2 na 15 seconden op rood gestaan te hebben op groen gaat, staan de stoplichten 1, 3 en 4 weer 15 seconden op rood. Enzovoort.
+De stoplichten in het kruispunt gaan een voor een aan. Elk stoplicht staat 15 seconden op groen. Nadat het stoplicht 10 seconden op groen heeft gestaan begint het groene licht te knipperen, dan weet je dat het over 5 seconden rood wordt. Dat is overigens een van onze verdiepingsopdrachten. We hebben geen oranje licht in ons kruispunt, alleen rood en groen. Nadat het stoplicht op rood is gegaan, moet je ongeveer 45 seconden wachten voordat hij weer op groen springt. Dit is zo omdat de andere drie stoplichten 15 seconden op groen gaan, dus moet elk stoplicht 45 seconden wachten totdat die weer op groen springt. Tenzij er een bus of een voetganger aankomt, die hebben altijd voorrang. Dus als stoplicht 1 15 seconden op groen staat, staan de stoplichten 2, 3 en 4 15 seconden op rood. Als vervolgens stoplicht 2 na 15 seconden op rood gestaan te hebben op groen gaat, staan de stoplichten 1, 3 en 4 weer 15 seconden op rood. Enzovoort.
 
 ### BUSLIJN
 
